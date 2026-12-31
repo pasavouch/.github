@@ -5,9 +5,11 @@ A digital platform for mobile load-to-cash services in the Philippines.
 ## App Screenshots
 
 <p align="center">
-  <img src="screenshots/home.jpg" alt="Home" width="30%" />
-  <img src="screenshots/conversion.jpg" alt="Load Conversion" width="30%" />
-  <img src="screenshots/payout-methods.jpg" alt="Payout Methods" width="30%" />
+  <img src="screenshots/home.jpg" alt="Home" width="28%" />
+  &nbsp;&nbsp;
+  <img src="screenshots/conversion.jpg" alt="Load Conversion" width="28%" />
+  &nbsp;&nbsp;
+  <img src="screenshots/payout-methods.jpg" alt="Payout Methods" width="28%" />
 </p>
 
 ## Download
