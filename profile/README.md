@@ -1,6 +1,6 @@
 Welcome to the official GitHub organization of Pasavouch.
 
-We are a Philippine-based digital platform focused on providing accessible and convenient mobile load-to-cash services. Through our Android application, we aim to simplify prepaid load conversion while continuously enhancing the overall user experience.
+We are a Philippine-based digital platform focused on providing accessible and convenient mobile load-to-cash services. Through our Android application, we aim to simplify prepaid load conversion and enhance the overall user experience.
 
 ## Official Android App
 
