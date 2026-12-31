@@ -11,7 +11,7 @@ Download the latest stable version of the Pasavouch Android app.
 ## Official Links
 
 - Website: [pasavouch.com](https://pasavouch.com)
-- Facebook: [Pasavouch](https://www.facebook.com/pasavouch)
+- Facebook: [https://www.facebook.com/pasavouch](https://www.facebook.com/pasavouch)
 - Email: [support@pasavouch.com](mailto:support@pasavouch.com)
 
 ---
