@@ -6,7 +6,7 @@ A Philippine-based digital platform providing mobile load-to-cash services.
 
 Download the latest stable version of the Pasavouch Android app.
 
-[![Download APK](https://img.shields.io/badge/Download-APK-004364?style=for-the-badge&logo=android&logoColor=white)](https://github.com/pasavouch/pasavouch/releases/download/v4.2.0/com-pasavouch-android-v4.2.0.apk)
+[![Download APK](https://img.shields.io/badge/Download-APK-004364?style=for-the-badge&logo=android&logoColor=white)](https://github.com/pasavouch/pasavouch/releases/latest/download/com-pasavouch-android-v4.3.0.apk)
 
 ## Official Links
 
@@ -16,4 +16,4 @@ Download the latest stable version of the Pasavouch Android app.
 
 ---
 
-Copyright © 2026 Pasavouch. All rights reserved.
+Copyright © 2027 Pasavouch. All rights reserved.
